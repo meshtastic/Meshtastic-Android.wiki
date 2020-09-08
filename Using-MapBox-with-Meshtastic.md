@@ -10,3 +10,10 @@ This is fairly simple to do.
 * Create an account at MapBox
 * Copy the public token associated with that account to the clipboard
 * Paste that into the file "…/src/main/res/values/mapbox-token.xml"
+
+## Examples of what can be achieved with MapBox
+
+MapBox is an external service with many features that can be included in the Meshtastic app.
+
+The following link shows many of the available features:
+https://docs.mapbox.com/mapbox-gl-js/examples/
