@@ -17,3 +17,8 @@ MapBox is an external service with many features that can be included in the Mes
 
 The following link shows many of the available features:
 https://docs.mapbox.com/mapbox-gl-js/examples/
+
+## Basics of using MapBox with Android Apps
+
+MapBox provide a simple example of how to display a basic map in an Android App:
+https://docs.mapbox.com/android/maps/overview/#add-a-map
