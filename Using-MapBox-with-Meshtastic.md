@@ -1,4 +1,5 @@
 
+If you build Meshtastic as per the standard instructions then you may notice that the maps are not shown. This is because there is an extra step to setting up MapBox (an external service) with Meshtastic.
 
 ## Getting MapBox to work with your local copy of Meshtastic
 
