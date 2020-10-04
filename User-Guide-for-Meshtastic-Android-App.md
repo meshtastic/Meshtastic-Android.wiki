@@ -37,8 +37,6 @@ Open the App and you should see a screen like this.  You can move through the ta
 
 ![App Main screen](https://github.com/qurm/Meshtastic-docs/blob/main/MainScreen1_crop_s.jpg)
 
-If you'd like to take part in testing the latest software as it being developed, you can join this [Google group](https://groups.google.com/forum/#!forum/meshtastic-alpha-testers) and then go [here](https://play.google.com/apps/testing/com.geeksville.mesh) to opt-in to *alpha* testing for the latest version of app.
-
 ## Connecting
 
 You will need a device with Meshtastic installed to go any further.  See the Device User Guide, or the project documents on GitHub to get your device ready.
@@ -63,12 +61,31 @@ If there is no Device shown, just the `None (disable)` as below, then the device
 
 
 # Common Tasks  
+Once you are connected to a Device the App will work, and you can test it by "sending" a message.  However you will need to join or create a new mesh network so you have someone to communicate with.  If you you have been given a QR code or link for Meshtastic, then skip ahead, otherwise you will need to Setup a Channel.
+
+## Setup a Channel
+To use Meshtastic you need to setup a Channel, and share the details with your group.  The group is private and only those who have the details can join the group and see the messages.  You will need to do this once initially, and then only when you want to change or make a new mesh network group.
+ 
+The Channel tab allow you to do this.  This screen is initially locked, so that you don't change it accidentally.  Press the lock symbol, and you will be able to edit.  First, select the Channel options, as shown here, and chose the most appropriate option:
+
+![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChangeChannel1_s.jpg)
+
+Here we selected `Medium Range (but fast)`, and then make a Channel Name using the keyboard.  This identifies your group, here `Owl Team`.
+
+![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChangeChannel2_s.jpg)
+
+You will see a warning because changing the Channel will break communications with your group, if you change your settings without sharing the new details with the group.
+
+![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChangeChannel3_crop_s.jpg)
+
+The app will generate a new QR code on the screen, and this encodes the channel details, for sharing with the new group.  You can share the QR code with other Meshtastic users, or use the Share button, and share the link to the new Channel via message, SMS etc.
+
+## Join a Channel
+ToDo - when the key is shared with you.
 
 ## Send a message
 ToDo
 ## View your group
-ToDo
-## Select a Channel
 ToDo
 ## View the map
 ToDo
@@ -91,6 +108,8 @@ ToDo
 - Point to the relevant parts of the community documentation.
 - Mention support is only community, open source.
 - Point to other resources.
+
+If you'd like to take part in testing the latest software as it being developed, you can join this [Google group](https://groups.google.com/forum/#!forum/meshtastic-alpha-testers) and then go [here](https://play.google.com/apps/testing/com.geeksville.mesh) to opt-in to *alpha* testing for the latest version of app.
 
 ## Links
 
