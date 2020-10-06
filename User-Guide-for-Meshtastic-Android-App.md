@@ -62,7 +62,7 @@ If there is no Device shown, just the `None (disable)` as below, then the device
 
 
 # Common Tasks  
-Once you are connected to a Device the App will work, and you can test it by "sending" a message.  However you will need to join or create a new mesh network so you have someone to communicate with.  If you you have been given a QR code or link for Meshtastic, then skip ahead, otherwise you will need to Setup a Channel.
+Once you are connected to a Device the App will work, and you can test it by "sending" a message.  However you will need to join or create a new mesh network so you have someone to communicate with.  If you have been sent a QR code or link for Meshtastic, then skip ahead to Join a Channel, otherwise you will need to Setup a Channel.
 
 ## Setup a Channel
 To use Meshtastic you need to setup a Channel, and share the details with your group.  The group is private and only those who have the details can join the group and see the messages.  You will need to do this once initially, and then only when you want to change or make a new mesh network group.
@@ -73,28 +73,31 @@ The Channel tab allow you to do this.  This screen is initially locked, so that 
 
 Here we selected `Medium Range (but fast)`, and then make a Channel Name using the keyboard.  This identifies your group, here `Owl Team`.
 
-![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChangeChannel2_s.jpg)
+![Channel screen name](https://github.com/qurm/Meshtastic-docs/blob/main/ChangeChannel2_s.jpg)
 
 You will see a warning because changing the Channel will break communications with your group, i.e. if you change your settings without sharing the new details with the group.
 
-![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChangeChannel3_crop_s.jpg)
+![Channel screen warning](https://github.com/qurm/Meshtastic-docs/blob/main/ChangeChannel3_crop_s.jpg)
 
-The app will generate a new QR code on the screen, and this encodes the channel details, for sharing with the new group.  You can share the QR code with other Meshtastic users, or use the Share button, and share the link to the new Channel via message, SMS etc.
+The app will generate a new QR code on the screen, and this encodes the channel details and a random 256-bit key for sharing with the new group.  You can share the QR code with other Meshtastic users, or use the Share button and share the link via chat message, SMS, email (the link is a very long code, for example: https://www.meshtastic.org/c/#GAEiIPBUiiLq74okyCaw3rq5vs4cTE3awoMUJ3P2ALrh-nhLKghPd2wgVGVhbQ== ).
 
 ## Join a Channel
-If another user shares a QR code, you should be able to scan it with your camera (not all phone cameras will recognise QR codes).
+If another user shares a QR code, you should be able to scan it with your camera (phones with Android 9 or later will recognise QR codes).
 1. You will see a message like *Tap here to go to "www.meshtastic.org" in your browser*.  
-2. Proceed and it will launch the Meshtastic app, and you should see a message like *Do you want to switch to the <name> channel?*.  
+2. Proceed and it will launch the Meshtastic app, and you should see a message like *Do you want to switch to the 'Owl Team' channel?*.  
 3. Accept this, and the app will change to this new channel.  You will lose any current channel setting!
 
 If the channel is shared as a link via a message, or email, you can click on the link and follow similar steps.
 
 You can test this with the QR code shown below.
+---
+*Note: You must use a link or a QR Code to Join a Channel.  Setting the Channel Settings to the same Name and Options will not work as there is also a shared key encoded in the link.*
+*Note: your app must be connected to an active Meshtastic device for the link or QR Code to work.*
 
-**Note:** your app must be connected to an active Meshtastic device for this to work.
+---
 
-![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChannelQRCodeAccept1_crop_s.jpg)
-![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChannelQRcode1_crop_s.jpg)
+![QR Code Share](https://github.com/qurm/Meshtastic-docs/blob/main/ChannelQRcode1_crop_s.jpg)
+![QR Code Accept](https://github.com/qurm/Meshtastic-docs/blob/main/ChannelQRCodeAccept1_crop_s.jpg)
 
 ## Send a message
 ToDo
