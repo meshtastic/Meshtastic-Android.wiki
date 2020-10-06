@@ -52,7 +52,7 @@ Open the Settings tab (last tab), and it should look similar to the screen below
 
 ![Settings screen](https://github.com/qurm/Meshtastic-docs/blob/main/SettingsDevice2_crop_s.jpg)
 
-5. This should start the communication with the Device.  Check the menu (top-right), open *Debug Panel*, and you should see some messages as shown below.
+5. This should start the communication with the Device.  The cloud icon, on the status bar, will have a tick.   Also you can check the *Debug Panel*, via the menu (top-right), and you should see some messages as shown below.
 
 ![Debug Panel](https://github.com/qurm/Meshtastic-docs/blob/main/DebugPanel1_crop_s.jpg)
 
@@ -74,14 +74,20 @@ Here we selected `Medium Range (but fast)`, and then make a Channel Name using t
 
 ![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChangeChannel2_s.jpg)
 
-You will see a warning because changing the Channel will break communications with your group, if you change your settings without sharing the new details with the group.
+You will see a warning because changing the Channel will break communications with your group, i.e. if you change your settings without sharing the new details with the group.
 
 ![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChangeChannel3_crop_s.jpg)
 
 The app will generate a new QR code on the screen, and this encodes the channel details, for sharing with the new group.  You can share the QR code with other Meshtastic users, or use the Share button, and share the link to the new Channel via message, SMS etc.
 
 ## Join a Channel
-ToDo - when the key is shared with you.
+If another user shares a QR code, you should be able to scan it with your camera (not all phone cameras will recognise QR codes).
+You will see a message like *Tap here to go to "www.meshtastic.org" in your browser*.  Proceed and it will launch the Meshtastic app, and you should see a message like *Do you want to switch to the <name> channel?*.  Accept this, and the app will change to this new channel.  You will lose any current channel setting.
+Note that your app must be connected to an active Meshtastic device for this to work.
+You can test this with the QR code shown below.
+
+![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChannelQRCodeAccept1_crop_s.jpg)
+![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChannelQRCode1_crop_s.jpg)
 
 ## Send a message
 ToDo
