@@ -57,6 +57,7 @@ Open the Settings tab (last tab), and it should look similar to the screen below
 ![Debug Panel](https://github.com/qurm/Meshtastic-docs/blob/main/DebugPanel1_crop_s.jpg)
 
 If there is no Device shown, just the `None (disable)` as below, then the device may be off, or in a sleep mode.  Try to reset, or press a button to wake it.
+
 ![Settings screen](https://github.com/qurm/Meshtastic-docs/blob/main/SettingsDevice3_crop_s.jpg)
 
 
@@ -82,17 +83,28 @@ The app will generate a new QR code on the screen, and this encodes the channel 
 
 ## Join a Channel
 If another user shares a QR code, you should be able to scan it with your camera (not all phone cameras will recognise QR codes).
-You will see a message like *Tap here to go to "www.meshtastic.org" in your browser*.  Proceed and it will launch the Meshtastic app, and you should see a message like *Do you want to switch to the <name> channel?*.  Accept this, and the app will change to this new channel.  You will lose any current channel setting.
-Note that your app must be connected to an active Meshtastic device for this to work.
+1. You will see a message like *Tap here to go to "www.meshtastic.org" in your browser*.  
+2. Proceed and it will launch the Meshtastic app, and you should see a message like *Do you want to switch to the <name> channel?*.  
+3. Accept this, and the app will change to this new channel.  You will lose any current channel setting!
+
+If the channel is shared as a link via a message, or email, you can click on the link and follow similar steps.
+
 You can test this with the QR code shown below.
 
+**Note:** your app must be connected to an active Meshtastic device for this to work.
+
 ![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChannelQRCodeAccept1_crop_s.jpg)
-![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChannelQRCode1_crop_s.jpg)
+![Channel screen](https://github.com/qurm/Meshtastic-docs/blob/main/ChannelQRcode1_crop_s.jpg)
 
 ## Send a message
 ToDo
 ## View your group
 ToDo
+
+The group list shows all the people that have connected to the same Channel.
+
+For each entry, it shows the last time they were active, and their power status (on battery, or external power).
+
 ## View the map
 ToDo
 
