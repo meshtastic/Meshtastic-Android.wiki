@@ -65,7 +65,7 @@ If there is no Device shown, just the `None (disable)` as below, then the device
 Once you are connected to a Device the App will work, and you can test it by "sending" a message.  However you will need to join or create a new mesh network so you have someone to communicate with.  If you have been sent a QR code or link for Meshtastic, then skip ahead to Join a Channel, otherwise you will need to Setup a Channel.
 
 ## Setup a Channel
-To use Meshtastic you need to setup a Channel, and share the details with your group.  The group is private and only those who have the details can join the group and see the messages.  You will need to do this once initially, and then only when you want to change or make a new mesh network group.
+To use Meshtastic you need to setup a Channel, and share the details with your group.  The group is private and only those who have the details can join the group and see the messages.  You will need to do this once initially, and then only when you want to change or make a new mesh network group. For a new device you will see there is a default setting, shown as `#Default-G, Very long range (but slow)`.  It is OK to use this initially.
  
 The Channel tab allow you to do this.  This screen is initially locked, so that you don't change it accidentally.  Press the lock symbol, and you will be able to edit.  First, select the Channel options, as shown here, and chose the most appropriate option:
 
@@ -90,8 +90,10 @@ If another user shares a QR code, you should be able to scan it with your camera
 If the channel is shared as a link via a message, or email, you can click on the link and follow similar steps.
 
 You can test this with the QR code shown below.
+
 ---
 *Note: You must use a link or a QR Code to Join a Channel.  Setting the Channel Settings to the same Name and Options will not work as there is also a shared key encoded in the link.*
+
 *Note: your app must be connected to an active Meshtastic device for the link or QR Code to work.*
 
 ---
@@ -101,23 +103,32 @@ You can test this with the QR code shown below.
 
 ## Send a message
 ToDo
-## View your group
+## View your Network
 ToDo
 
-The group list shows all the people that have connected to the same Channel.
+The network list shows all the users (devices) that have connected to the same Channel. For each entry, it shows the last time they were active, and their last known power status (battery & percentage, or external power).
 
-For each entry, it shows the last time they were active, and their power status (on battery, or external power).
+This is really a list of network nodes, and where there is a named user connected to the device, you will see the user name, otherwise the node is shown as `Unknown ac32` (where `ac32` is derived from the MAC address.)
+
+Todo image
 
 ## View the map
 ToDo
+
+The Map tab will show a local map with an icon for each active mesh node that has a known position.  The users initials (`EE, MB`) are shown against the icon.
+
+The map is not developed by the Meshatastic project, and the source of the maps is [Mapbox](https://docs.mapbox.com/help/how-mapbox-works/) (free-tier), and the map data is sourced from [OpenStreetMap OSM](https://www.openstreetmap.org/).  There is currently (October 2020) no off-line maps (phone needs mobile data), although this will be improved in the future.
+If you don't see the features that you'd expect on the map then head over to [OpenStreetMap OSM](https://www.openstreetmap.org/) where you can contribute new data to the map.
 
 
 # Advanced Tasks  
 
 ## Configure a Channel
-ToDo
+ToDo - different modes and configuration, more technical details
 
 # Troubleshooting
+
+**Multiple Users, multiple devices**
 
 **Pairing** Pairing
 
@@ -135,8 +146,13 @@ If you'd like to take part in testing the latest software as it being developed,
 ## Links
 
 ### Meshtastic Project
-Discussion group - ask questions here:  https://meshtastic.discourse.group/
+- https://meshtastic.discourse.group/  Discussion group - get more info & ask questions here.
+- https://github.com/meshtastic/Meshtastic-Android/wiki  Github for this Android application.
+- https://github.com/meshtastic/Meshtastic-device/wiki  Github for the radio device application.
+- https://github.com/meshtastic/Meshtastic-device/wiki/Hardware-Information  Device and hardware reference
 
 ### Technology
-[LoRa on Wikipedia](https://en.wikipedia.org/wiki/LoRa)
-project etc
+- [LoRa on Wikipedia](https://en.wikipedia.org/wiki/LoRa)
+- [Mapbox](https://docs.mapbox.com/help/how-mapbox-works/) Source of the mapping application.
+- [OpenStreetMap OSM](https://www.openstreetmap.org/) Source of the map data.
+
