@@ -112,9 +112,9 @@ ToDo - meaning of symbols; store & forward;
 
 ## View your Network
 
-The network list shows all the users (devices) that have connected to the same Channel. For each entry, it shows the last time they were active, and their last known power status (battery & percentage, or external power).
+The network list shows all the users (devices) that have connected to the same Channel. For each entry, it shows the last time they were active, their distance, and their last known power status (battery & percentage, or external power).  In the example below, Eddie is the local user, Mike is active and 29m away, and a third node has been inactive since 9:02pm.
 
-This is really a list of network nodes, and where there is a named user connected to the device, you will see the user name, otherwise the node is shown as `Unknown ac32` (where `ac32` is the last 4 hex digits from the MAC address.)
+This is a list of network nodes, rather than users, so where there is a named user connected to the device, you will see the user name, otherwise the node is shown as `Unknown a3c9` (where `a3c9` is the last 4 hex digits from the MAC address.)
 
 ![Node list](https://github.com/qurm/Meshtastic-docs/blob/main/NodeList1_crop_s.jpg)
 
