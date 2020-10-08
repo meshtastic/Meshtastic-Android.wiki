@@ -45,14 +45,18 @@ Open the Settings tab (last tab), and it should look similar to the screen below
 
 ![Settings screen](https://github.com/qurm/Meshtastic-docs/blob/main/SettingsDevice1_crop_s.jpg)
 
-1. Select the Device by name, "Meshtastic_a558" in the example below.
+1. Select the Device by name, "Meshtastic_b615" in the example below. (You will see any active devices within range, so make sure to get the right one.)
 2. You will need to "pair" the device by entering a PIN shown on the device screen*.  This can alternatively be done in the phone Bluetooth settings. (If the Device has no screen, the PIN may not be required.  For a development device, it may also be displayed on the PlatformIO terminal.)
 2. Edit the "Your name", e.g. to be *"Mike Bird"*.  This is the name that other people will see, so make it unique within your group.
-2. The initials e.g. *"MB"* should also be unique and will be used to identify you in the message history and on the map.
+2. The initials e.g. *"MB"* should also be unique and will be used to identify you in the message history and on the device screens.
 
-![Settings screen](https://github.com/qurm/Meshtastic-docs/blob/main/SettingsDevice2_crop_s.jpg)
+![Settings screen](https://github.com/qurm/Meshtastic-docs/blob/main/SettingsDevice5_crop_s.jpg)
 
-5. This should start the communication with the Device.  The cloud icon, on the status bar, will have a tick.   Also you can check the *Debug Panel*, via the menu (top-right), and you should see some messages as shown below.
+5. This should start the communication with the Device.  The cloud icon, on the status bar, will have a tick.   
+
+![Status bar](https://github.com/qurm/Meshtastic-docs/blob/main/StatusBar_s.jpg)
+
+Also you can check the *Debug Panel*, via the menu (top-right), and you should see some messages as shown below.
 
 ![Debug Panel](https://github.com/qurm/Meshtastic-docs/blob/main/DebugPanel1_crop_s.jpg)
 
@@ -102,24 +106,27 @@ You can test this with the QR code shown below.
 ![QR Code Accept](https://github.com/qurm/Meshtastic-docs/blob/main/ChannelQRCodeAccept1_crop_s.jpg)
 
 ## Send a message
-ToDo
+ToDo - meaning of symbols; store & forward;
+
+![Message screen](https://github.com/qurm/Meshtastic-docs/blob/main/MessageScreen2_crop_s.jpg)
+
 ## View your Network
-ToDo
 
 The network list shows all the users (devices) that have connected to the same Channel. For each entry, it shows the last time they were active, and their last known power status (battery & percentage, or external power).
 
-This is really a list of network nodes, and where there is a named user connected to the device, you will see the user name, otherwise the node is shown as `Unknown ac32` (where `ac32` is derived from the MAC address.)
+This is really a list of network nodes, and where there is a named user connected to the device, you will see the user name, otherwise the node is shown as `Unknown ac32` (where `ac32` is the last 4 hex digits from the MAC address.)
 
-Todo image
+![Node list](https://github.com/qurm/Meshtastic-docs/blob/main/NodeList1_crop_s.jpg)
 
 ## View the map
-ToDo
+ToDo - any map symbols other details?
 
-The Map tab will show a local map with an icon for each active mesh node that has a known position.  The users initials (`EE, MB`) are shown against the icon.
+The Map tab will show a local map with an icon for each active mesh node that has a known position.  The users names are shown against the icon.
 
-The map is not developed by the Meshatastic project, and the source of the maps is [Mapbox](https://docs.mapbox.com/help/how-mapbox-works/) (free-tier), and the map data is sourced from [OpenStreetMap OSM](https://www.openstreetmap.org/).  There is currently (October 2020) no off-line maps (phone needs mobile data), although this will be improved in the future.
+![Map screen](https://github.com/qurm/Meshtastic-docs/blob/main/MapScreen1_crop_s.jpg)
+
+The map is not developed by the Meshtastic project, and the source of the maps is [Mapbox](https://docs.mapbox.com/help/how-mapbox-works/) (free-tier), and the map data is sourced from [OpenStreetMap OSM](https://www.openstreetmap.org/).  There is currently (October 2020) no off-line maps (phone needs mobile data), although this will be improved in the future.
 If you don't see the features that you'd expect on the map then head over to [OpenStreetMap OSM](https://www.openstreetmap.org/) where you can contribute new data to the map.
-
 
 # Advanced Tasks  
 
@@ -128,9 +135,16 @@ ToDo - different modes and configuration, more technical details
 
 # Troubleshooting
 
+**Debug Panel**
+Todo
+
 **Multiple Users, multiple devices**
+Todo - switching between devices, effect on message history, etc
 
 **Pairing** Pairing
+To Do - device screen when pairing. 
+No screen
+
 
 **Permissions** The application will need access to your Location, and should be permitted as "Allow all the time", and to Notifications. These permissions are required as the application will "listen" for incoming messages from the radio device in the background.
 
