@@ -27,7 +27,7 @@ The application will need access to your Location, and should be permitted as "A
 
 image settings
 
-ToDo - minimum Android & phone requirements
+The application may not be found if your phone/Android version are too old.  The minimum Android version is 5.0 (Lollipop 2014, first BLE support).  However Android 6, Marshmallow 2015, is recommended as the Bluetooth is more stable.  See [Android_version_history](https://en.wikipedia.org/wiki/Android_version_history).
 
 ---
 *Note: In your phone Settings, Location Services should be enabled, and Bluetooth should be turned on.*
@@ -106,7 +106,18 @@ You can test this with the QR code shown below.
 ![QR Code Accept](https://github.com/qurm/Meshtastic-docs/blob/main/ChannelQRCodeAccept1_crop_s.jpg)
 
 ## Send a message
-ToDo - meaning of symbols; store & forward;
+ToDo - confirm meaning of symbols; store & forward; time-out durations; does a router confirmation mean a tick?
+
+The message window operates like any chat applications.  Note that any messages sent go to the whole group, and there is no one-to-one message feature.  
+
+With LoRa (or any radio) there is some uncertainty that the messages has been received, so there is a confirmation built-in to the protocol.  There are small cloud icons shown to the right of the messages you send:
+- Cloud only: message has been sent via Bluetooth and transmitted via LoRa.
+- Cloud with a check mark: message has been delivered to at least one node in the mesh and at least one node sent back a confirmation (successfully received by the initial sender).
+- Cloud crossed out: message may have been delivered to at least one node in the mesh. If at least one node sent a confirmation back the initial sender did not receive the confirmation within a certain timeout.
+
+Thus, in a group size of 3 and up, confirmations could be from any one device (not person), so it is good practice to respond, so the initial sender knows you have read their message.
+
+There is no long-term store-and-forward of messages, so messages not received within a time-out (duration?) are lost.
 
 ![Message screen](https://github.com/qurm/Meshtastic-docs/blob/main/MessageScreen2_crop_s.jpg)
 
