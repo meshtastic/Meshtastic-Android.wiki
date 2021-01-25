@@ -144,6 +144,16 @@ If you don't see the features that you'd expect on the map then head over to [Op
 ## Configure a Channel
 ToDo - different modes and configuration, more technical details
 
+
+Various data-rates are selectable when configuring a channel and are inversely proportional to the theoretical range of the devices:  
+
+|       Channel setting      |     Data-rate        |
+|----------------------------|----------------------|
+| Short range (but fast)     | 21.875 kbps          |
+| Medium range (but fast)    | 5.469 kbps           |
+| Long range (but slower)    | 0.275 kbps           |
+| Very long range (but slow) | 0.183 kbps (default) |
+
 # Troubleshooting
 
 **Debug Panel**
