@@ -136,7 +136,7 @@ The Map tab will show a local map with an icon for each active mesh node that ha
 
 ![Map screen](https://github.com/qurm/Meshtastic-docs/blob/main/MapScreen1_crop_s.jpg)
 
-The map is not developed by the Meshtastic project, and the source of the maps is [Mapbox](https://docs.mapbox.com/help/how-mapbox-works/) (free-tier), and the map data is sourced from [OpenStreetMap OSM](https://www.openstreetmap.org/).  There is currently (October 2020) no off-line maps (phone needs mobile data), although this will be improved in the future.
+The map is not developed by the Meshtastic project, and the source of the maps is [Mapbox](https://docs.mapbox.com/help/how-mapbox-works/) (free-tier), and the map data is sourced from [OpenStreetMap OSM](https://www.openstreetmap.org/).  There is currently (January 2021) no off-line maps (phone needs mobile data), although this will be improved in the future.
 If you don't see the features that you'd expect on the map then head over to [OpenStreetMap OSM](https://www.openstreetmap.org/) where you can contribute new data to the map.
 
 # Advanced Tasks  
