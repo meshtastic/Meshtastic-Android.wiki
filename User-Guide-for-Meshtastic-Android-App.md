@@ -46,9 +46,9 @@ Open the Settings tab (last tab), and it should look similar to the screen below
 ![Settings screen](https://github.com/qurm/Meshtastic-docs/blob/main/SettingsDevice1_crop_s.jpg)
 
 1. Select the Device by name, "Meshtastic_b615" in the example below. (You will see any active devices within range, so make sure to get the right one.)
-2. You will need to "pair" the device by entering a PIN shown on the device screen*.  This can alternatively be done in the phone Bluetooth settings. (If the Device has no screen, the PIN may not be required.  For a development device, it may also be displayed on the PlatformIO terminal.)
-2. Edit the "Your name", e.g. to be *"Mike Bird"*.  This is the name that other people will see, so make it unique within your group.
-2. The initials e.g. *"MB"* should also be unique and will be used to identify you in the message history and on the device screens.
+2. You will need to "pair" the device by entering a PIN shown on the device screen. This can alternatively be done in the phone Bluetooth settings. If the Device has no screen, but it's connected via USB, it may be displayed on a serial terminal (921600 Baud). For a development device, the PlatformIO terminal would come in handy.
+3. Edit the "Your name", e.g. to be *"Mike Bird"*.  This is the name that other people will see, so make it unique within your group.
+4. The initials e.g. *"MB"* should also be unique and will be used to identify you in the message history and on the device screens.
 
 ![Settings screen](https://github.com/qurm/Meshtastic-docs/blob/main/SettingsDevice5_crop_s.jpg)
 
